@@ -20,3 +20,16 @@ print(c)
 
 result:
 2
+
+3.
+```swift
+import UIKit
+
+var a = "35"
+var b = "2"
+print("a = \(a)" + "," + " b = \(b)")
+
+```
+
+result:
+a = 35, b = 2

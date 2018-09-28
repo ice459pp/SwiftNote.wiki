@@ -74,4 +74,23 @@ result:
 Book is Swift Developer, price is 600, page is 120
 
 7.
+```swift
+import UIKit
 
+var s1: String? = "abc"
+// if s1 is not nil, print out s1 value
+if (s1 != nil) {
+    print(s1!)
+} else {
+    print("s1 is nil")
+}
+
+// if s1 is not nil, assign s1 to text
+if let text = s1 {
+    print(text)
+}
+
+```
+result:
+abc
+abc

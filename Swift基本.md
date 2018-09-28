@@ -49,3 +49,17 @@ if (r1 == nil) {
 
 result:
 n is 123
+
+5.
+```swift
+import UIKit
+
+var t = ("a", "b", "c")
+print(t.1)
+
+```
+result:
+b
+
+
+

@@ -152,6 +152,7 @@ switch a {
 case 60...100:
     print("in 60...100")
     fallthrough
+    // the 20...50 will not check
 case 20...50:
     print("in 20...50")
 default:

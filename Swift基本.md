@@ -33,3 +33,19 @@ print("a = \(a)" + "," + " b = \(b)")
 
 result:
 a = 35, b = 2
+
+4. 
+```swift
+import UIKit
+
+var r1 = Int("123")
+if (r1 == nil) {
+    print("n is nil")
+} else {
+    print("n is \(r1!)")
+}
+
+```
+
+result:
+n is 123

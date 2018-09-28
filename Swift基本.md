@@ -99,7 +99,7 @@ abc
 ```swift
 import UIKit
 
-// Swift declaration s1: String! = "abc" is equal to Kotlin s1: String = "abc"
+// Swift declaration s1: String! is equal to Kotlin lateinit s1: String
 var s1: String! = nil
 
 // this will occur error

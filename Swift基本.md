@@ -39,7 +39,7 @@ a = 35, b = 2
 import UIKit
 
 var r1 = Int("123")
-if (r1 == nil) {
+if r1 == nil {
     print("n is nil")
 } else {
     print("n is \(r1!)")
@@ -79,7 +79,7 @@ import UIKit
 
 var s1: String? = "abc"
 // if s1 is not nil, print out s1 value
-if (s1 != nil) {
+if s1 != nil {
     print(s1!)
 } else {
     print("s1 is nil")

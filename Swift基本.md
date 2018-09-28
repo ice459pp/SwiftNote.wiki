@@ -61,5 +61,17 @@ print(t.1)
 result:
 b
 
+6.
+```swift
+import UIKit
 
+var book = (name: "Swift Developer", price: 600, page: 120)
+print("Book is \(book.name), price is \(book.price), page is \(book.page)")
+
+```
+
+result: 
+Book is Swift Developer, price is 600, page is 120
+
+7.
 

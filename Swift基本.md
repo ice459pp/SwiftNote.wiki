@@ -94,3 +94,15 @@ if let text = s1 {
 result:
 abc
 abc
+
+8.
+```swift
+import UIKit
+
+// Swift declaration s1: String! = "abc" is equal to Kotlin s1: String = "abc"
+var s1: String! = nil
+
+// this will occur error
+print(s1.append("hello"))
+
+```

@@ -106,3 +106,60 @@ var s1: String! = nil
 print(s1.append("hello"))
 
 ```
+
+9.
+```swift
+import UIKit
+
+let a = 100
+switch a {
+case 60..<100:
+    print("in 60...100")
+default:
+    print("not match any")
+}
+
+```
+result:
+not match any
+
+10.
+
+```swift
+import UIKit
+
+let a = 100
+switch a {
+case 60...100:
+    print("in 60...100")
+default:
+    print("not match any")
+}
+
+```
+
+result:
+in 60...100
+
+11.
+
+```swift
+import UIKit
+
+let a = 100
+switch a {
+// between 60 and 100
+case 60...100:
+    print("in 60...100")
+    fallthrough
+case 20...50:
+    print("in 20...50")
+default:
+    print("not match any")
+}
+
+```
+
+result:
+in 60...100
+in 20...50

@@ -208,33 +208,16 @@ import UIKit
 // by is +1, you can set negtive value
 for i in stride(from: 0, to: 10, by: 1) {
     // print the current i
-    print(String(i) + "\n")
+    print(String(i), terminator: " ")
     
     // i will plus 1 in the end
 }
 
+
 ```
 result:
 
-0
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
+0 1 2 3 4 5 6 7 8 9 
 
 14.
 ```swift

@@ -236,3 +236,28 @@ result:
 
 9
 
+14.
+```swift
+import UIKit
+
+// include 10
+for i1 in 1...10 {
+    print(i1, terminator: " ")
+}
+
+print("i1 complete")
+
+// exclude 10
+for i2 in 1..<10 {
+    print(i2, terminator: " ")
+}
+
+print("i2 complete")
+
+
+```
+result:
+
+1 2 3 4 5 6 7 8 9 10 i1 complete
+
+1 2 3 4 5 6 7 8 9 i2 complete

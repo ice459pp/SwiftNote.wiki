@@ -166,3 +166,46 @@ result:
 in 60...100
 
 in 20...50
+
+12.
+
+import UIKit
+
+var x = 10
+repeat {
+    print("x = \(x)")
+    x -= 1
+} while x > 0
+
+13.
+import UIKit
+
+// by is +1, you can set negtive value
+for i in stride(from: 0, to: 10, by: 1) {
+    // print the current i
+    print(String(i) + "\n")
+    
+    // i will plus 1 in the end
+}
+
+result:
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+

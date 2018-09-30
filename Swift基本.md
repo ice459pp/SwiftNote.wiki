@@ -244,3 +244,33 @@ result:
 1 2 3 4 5 6 7 8 9 10 i1 complete
 
 1 2 3 4 5 6 7 8 9 i2 complete
+
+15.
+
+```swift
+import UIKit
+
+// swift 包含break與continue用法
+// 可搭配標籤使用 使break或continue的效力 作用在外圍的迴圈
+
+iLoop:
+for i in 1...10 {
+    for j in 95...100 {
+        print("i,j is \(i),\(j) \n")
+        if (j == 97) {
+            break iLoop
+        }
+    }
+}
+
+
+```
+
+result:
+
+i,j is 1,95 
+
+i,j is 1,96 
+
+i,j is 1,97 
+

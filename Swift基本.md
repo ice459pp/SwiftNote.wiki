@@ -178,6 +178,7 @@ repeat {
 } while x > 0
 
 13.
+```swift
 import UIKit
 
 // by is +1, you can set negtive value
@@ -188,6 +189,7 @@ for i in stride(from: 0, to: 10, by: 1) {
     // i will plus 1 in the end
 }
 
+```
 result:
 0
 

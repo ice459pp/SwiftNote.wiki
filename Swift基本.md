@@ -168,14 +168,37 @@ in 60...100
 in 20...50
 
 12.
-
+```swift
 import UIKit
 
 var x = 10
 repeat {
-    print("x = \(x)")
+    print("x = \(x) \n")
     x -= 1
 } while x > 0
+```
+
+result:
+
+x = 10 
+
+x = 9 
+
+x = 8 
+
+x = 7 
+
+x = 6 
+
+x = 5 
+
+x = 4 
+
+x = 3 
+
+x = 2 
+
+x = 1 
 
 13.
 ```swift

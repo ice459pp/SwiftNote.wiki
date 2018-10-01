@@ -126,6 +126,8 @@ r1.num1 is 2, r2.num2 is 3
 ```swift
 import UIKit
 
+// this will return one function that two Int parameter return String type
+// return type is (Int, Int) -> String
 func math(isAdd: Bool) -> (Int, Int) -> String {
     return add
 }

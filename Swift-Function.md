@@ -84,12 +84,14 @@ func test1(p1: Int) {
 func test2(p1: inout Int) {
     // this will compile ok, because p1 is instance not value
     p1 += 1
-    print(p1)
 }
 
 var p = 100
 test2(p1: &p)
+print("p parameter is: \(p)")
+
 ```
 
 result: 
-101
+
+p parameter is: 101

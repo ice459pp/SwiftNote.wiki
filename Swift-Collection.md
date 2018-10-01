@@ -1,4 +1,4 @@
-### 建立Array
+### Array建立
 
 以下兩種標準宣告跟簡單宣告都是等價的
 ```swift
@@ -151,3 +151,44 @@ for i in book {
 result:
 
 Swift Android Java Bro. Cindy Collu 
+
+### Set建立
+```
+Set不能重複加入同樣的元素(Unique element)
+```
+```swift
+import UIKit
+
+// this num1 is Array
+var num1 = ["Swift", "Android", "Java"]
+
+// this num2
+var num2: Set<String> = ["Swift", "Android", "Java"]
+
+var r1 = num2.insert("Kotlin").inserted
+print("insert success? : \(r1)")
+
+var r2 = num2.insert("Swift").inserted
+print("insert success? : \(r2)")
+
+if (num2.contains("Java")) {
+    print("num2 contain Java")
+}
+
+let removeElement = num2.remove("Swift")
+if (removeElement != nil) {
+    print("remove success")
+} else {
+    print("remove fail")
+}
+
+```
+result:
+
+insert success? : true
+
+insert success? : false
+
+num2 contain Java
+
+remove success

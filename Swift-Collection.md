@@ -230,3 +230,89 @@ result:
 [1, 2, 3, 6, 7, 8]
 
 [1, 2, 3]
+
+### Set關聯判斷
+```swift
+import UIKit
+
+let a: Set<Int> = [1, 2, 3, 4, 5]
+let b: Set<Int> = [1, 2]
+let c: Set<Int> = [4, 5, 6, 7, 8]
+let d: Set<Int> = [1, 2]
+
+print("a==b: \(a == b)")
+print("b is subset of d: \(b.isSubset(of: d))")
+print("a is superset of b: \(a.isSuperset(of: b))")
+
+// this will result false, b should not be equal to d
+print("b is strict subset of d: \(b.isStrictSubset(of: d))")
+print("b is stric subset of a: \(b.isStrictSubset(of: a))")
+
+// b is not relative with c
+print("b is disjoint with c: \(b.isDisjoint(with: c))")
+
+```
+
+result:
+
+a==b: false
+
+b is subset of d: true
+
+a is superset of b: true
+
+b is strict subset of d: false
+
+b is stric subset of a: true
+
+b is disjoint with c: true
+
+### Dictionary宣告
+```swift
+import UIKit
+
+// this is standard Dictionary declaration
+var d1 = Dictionary<String, String>()
+
+// this is simple Dictionary declaration
+var d2 = [String: String]()
+```
+
+### Dictionary 操作
+```swift
+import UIKit
+
+var book = [String: String]()
+book["name"] = "Swift"
+book["author"] = "Dr. R"
+book["price"] = "500"
+book["price"] = "600"
+
+print("book key is : \(book.keys)")
+print("book value is : \(book.values)")
+
+// for in to get info
+for (key, value) in book {
+    print("\(key) is \(value)")
+}
+
+let isRemove = book.removeValue(forKey: "name")
+
+print("book name is \(book["name"])")
+
+```
+
+result: 
+
+book key is : ["name", "author", "price"]
+
+book value is : ["Swift", "Dr. R", "600"]
+
+name is Swift
+
+author is Dr. R
+
+price is 600
+
+book name is nil
+

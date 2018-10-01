@@ -1,4 +1,4 @@
-1. 
+### 底線表示
 ```swift
 import UIKit
 
@@ -9,7 +9,7 @@ print(i)
 result: 
 100000000
 
-2. 
+### 儲存單一字元
 ```swift
 import UIKit
 
@@ -21,7 +21,7 @@ print(c)
 result:
 2
 
-3.
+### \\()替換變數
 ```swift
 import UIKit
 
@@ -34,7 +34,7 @@ print("a = \(a)" + "," + " b = \(b)")
 result:
 a = 35, b = 2
 
-4. 
+### 整數轉換
 ```swift
 import UIKit
 
@@ -50,7 +50,7 @@ if r1 == nil {
 result:
 n is 123
 
-5.
+### Tuple類型
 ```swift
 import UIKit
 
@@ -61,7 +61,7 @@ print(t.1)
 result:
 b
 
-6.
+
 ```swift
 import UIKit
 
@@ -73,7 +73,7 @@ print("Book is \(book.name), price is \(book.price), page is \(book.page)")
 result: 
 Book is Swift Developer, price is 600, page is 120
 
-7.
+### 變數的初始化(可為nil)
 ```swift
 import UIKit
 
@@ -95,7 +95,7 @@ result:
 abc
 abc
 
-8.
+### 變數的初始化(不可為nil)
 ```swift
 import UIKit
 
@@ -107,7 +107,7 @@ print(s1.append("hello"))
 
 ```
 
-9.
+### switch-case
 ```swift
 import UIKit
 
@@ -123,7 +123,6 @@ default:
 result:
 not match any
 
-10.
 
 ```swift
 import UIKit
@@ -141,8 +140,7 @@ default:
 result:
 in 60...100
 
-11.
-
+### fallthrough用法
 ```swift
 import UIKit
 
@@ -167,7 +165,7 @@ in 60...100
 
 in 20...50
 
-12.
+### while用法
 ```swift
 import UIKit
 
@@ -200,7 +198,7 @@ x = 2
 
 x = 1 
 
-13.
+### for in stride用法
 ```swift
 import UIKit
 
@@ -219,7 +217,7 @@ result:
 
 0 1 2 3 4 5 6 7 8 9 
 
-14.
+### for in 用法
 ```swift
 import UIKit
 
@@ -245,7 +243,7 @@ result:
 
 1 2 3 4 5 6 7 8 9 i2 complete
 
-15.
+### break continue的標籤用法
 
 ```swift
 import UIKit

@@ -147,3 +147,27 @@ print(calculate(2, 3))
 
 result: 
 5
+
+### 巢狀Function
+```swift
+import UIKit
+
+func math(isAdd: Bool) -> (Int, Int) -> String {
+    func add(num1: Int, num2: Int) -> String {
+        return String(num1 + num2)
+    }
+    
+    func substract(num1: Int, num2: Int) -> String {
+        return String(num1 - num2)
+    }
+
+    return isAdd ? add : substract
+}
+
+let calculate = math(isAdd: true)
+print(calculate(2, 3))
+
+```
+result: 
+
+5

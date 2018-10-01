@@ -121,3 +121,23 @@ result:
 r1.num1 is 2, r2.num2 is 3
 
 r1.num1 is 2, r2.num2 is 3
+
+### 高等函示
+```swift
+import UIKit
+
+func math(isAdd: Bool) -> (Int, Int) -> String {
+    return add
+}
+
+func add(num1: Int, num2: Int) -> String {
+    return String(num1 + num2)
+}
+
+let calculate = math(isAdd: true)
+print(calculate(2, 3))
+
+```
+
+result: 
+5

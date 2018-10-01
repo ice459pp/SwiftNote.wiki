@@ -58,6 +58,7 @@ var arr2 = [String]()
 arr2.append("Apple")
 arr2.append("Bananas")
 
+// this like copy array, not instance reference
 arr1 = arr1 + arr2
 
 arr2.remove(at: 0)

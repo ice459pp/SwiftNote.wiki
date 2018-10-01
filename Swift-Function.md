@@ -122,7 +122,7 @@ r1.num1 is 2, r2.num2 is 3
 
 r1.num1 is 2, r2.num2 is 3
 
-### 高等函示
+### 高等Function
 ```swift
 import UIKit
 

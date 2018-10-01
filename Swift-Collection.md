@@ -125,3 +125,26 @@ result:
 Jave Swift C++ 
 
 C++ Jave Swift 
+
+### 二維Array
+```
+var arr = [[String]] 等價於 var arr = Array<Array<String>>()
+```
+
+```swift
+import UIKit
+
+var book = [[String]]()
+var names = ["Swift", "Android", "Java"]
+var authors = ["Bro.", "Cindy", "Collu"]
+
+book.append(names)
+book.append(authors)
+
+for i in book {
+    for j in i {
+        print(j, terminator: " ")
+    }
+}
+
+```

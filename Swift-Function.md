@@ -172,3 +172,5 @@ print(calculate(2, 3))
 result: 
 
 5
+
+### Closure閉包

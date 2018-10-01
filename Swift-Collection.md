@@ -79,3 +79,49 @@ result:
 JJave Python Swift C++ Apple Bananas 
 
 arr2 is empty now
+
+### Array sort()用法
+```swift
+import UIKit
+
+var arr1 = [String]()
+arr1.append("Jave")
+arr1.append("Swift")
+arr1.append("C++")
+
+// this will sort arr1 itself
+arr1.sort()
+for e in arr1 {
+    print(e, terminator: " ")
+}
+
+```
+result:
+
+C++ Jave Swift 
+
+### Array sorted()用法
+```swift
+import UIKit
+
+var arr1 = [String]()
+arr1.append("Jave")
+arr1.append("Swift")
+arr1.append("C++")
+
+// this will sort arr1 but not assign itself again, then return one new array
+var arr2 = arr1.sorted()
+for e in arr1 {
+    print(e, terminator: " ")
+}
+print("")
+for e in arr2 {
+    print(e, terminator: " ")
+}
+
+```
+result:
+
+Jave Swift C++ 
+
+C++ Jave Swift 

@@ -148,3 +148,6 @@ for i in book {
 }
 
 ```
+result:
+
+Swift Android Java Bro. Cindy Collu 

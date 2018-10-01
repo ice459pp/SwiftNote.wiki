@@ -129,11 +129,15 @@ import UIKit
 // this will return one function that two Int parameter return String type
 // return type is (Int, Int) -> String
 func math(isAdd: Bool) -> (Int, Int) -> String {
-    return add
+    return isAdd ? add : substract
 }
 
 func add(num1: Int, num2: Int) -> String {
     return String(num1 + num2)
+}
+
+func substract(num1: Int, num2: Int) -> String {
+    return String(num1 - num2)
 }
 
 let calculate = math(isAdd: true)

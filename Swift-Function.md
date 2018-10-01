@@ -95,3 +95,29 @@ print("p parameter is: \(p)")
 result: 
 
 p parameter is: 101
+
+### Function 承接
+```swift
+import UIKit
+
+func plus(num1: Int, num2: Int) -> (num1: Int, num2: Int, result: Int) {
+    return (num1, num2, num1 + num2)
+}
+
+let r1 = plus(num1: 2, num2: 3)
+print("r1.num1 is \(r1.num1), r2.num2 is \(r1.num2)")
+
+let myPlus: (Int, Int) -> (Int, Int, Int) = plus
+
+// you call myPlus(2, 3) is equal to call plus(2, 3)
+let r2 = myPlus(2, 3)
+// but r2.num1 occur error, because r2's type is (Int, Int) -> (Int, Int, Int)
+// not r1's type (num1: Int, num2: Int) -> (num1: Int, num2: Int, result: Int)
+print("r1.num1 is \(r2.0), r2.num2 is \(r2.1)")
+
+```
+result:
+
+r1.num1 is 2, r2.num2 is 3
+
+r1.num1 is 2, r2.num2 is 3

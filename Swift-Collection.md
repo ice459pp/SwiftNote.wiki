@@ -192,3 +192,41 @@ insert success? : false
 num2 contain Java
 
 remove success
+
+### Set運算
+```
+union 連集
+intersection 交集
+symmetricDifference = 連集 - 交集
+substracting 集合互減
+```
+
+```swift
+import UIKit
+
+var num1: Set<Int> = [1, 2, 3, 4, 5]
+var num2: Set<Int> = [4, 5, 6, 7, 8]
+
+// union
+print(num1.union(num2).sorted())
+
+// inter section
+print(num1.intersection(num2).sorted())
+
+// union result - intersection result = symmetricDifference result
+print(num1.symmetricDifference(num2).sorted())
+
+// set substract
+print(num1.subtracting(num2).sorted())
+
+```
+
+result:
+
+[1, 2, 3, 4, 5, 6, 7, 8]
+
+[4, 5]
+
+[1, 2, 3, 6, 7, 8]
+
+[1, 2, 3]

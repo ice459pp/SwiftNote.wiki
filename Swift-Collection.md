@@ -43,4 +43,38 @@ index = 2, value = C++
 
 names length is 3
 
+### Array操作
+```swift
+import UIKit
 
+var arr1 = [String]()
+arr1.append("Jave")
+arr1.append("Swift")
+arr1.append("C++")
+
+arr1.insert("Python", at: 1)
+
+var arr2 = [String]()
+arr2.append("Apple")
+arr2.append("Bananas")
+
+arr1 = arr1 + arr2
+
+arr2.remove(at: 0)
+arr2.remove(at: 0)
+for e in arr1 {
+    print(e, terminator: " ")
+}
+
+print("")
+if (arr2.isEmpty) {
+    print("arr2 is empty now")
+}
+
+```
+
+result:
+
+JJave Python Swift C++ Apple Bananas 
+
+arr2 is empty now

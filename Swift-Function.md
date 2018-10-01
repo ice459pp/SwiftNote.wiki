@@ -96,7 +96,7 @@ result:
 
 p parameter is: 101
 
-### Function 承接
+### Function指派
 ```swift
 import UIKit
 

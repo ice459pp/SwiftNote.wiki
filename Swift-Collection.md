@@ -22,7 +22,12 @@ print()
 
 // build this three values is different completely, and length is 3
 var names = ["Swift", "Java", "C++"]
-print("names length is \(names.count) and name[1] is \(names[1])")
+
+// enumerated to show index
+for (index, value) in names.enumerated() {
+    print("index = \(index), value = \(value)")
+}
+print("names length is \(names.count)")
 
 ```
 
@@ -30,6 +35,12 @@ result:
 
 10 10 10 
 
-names length is 3 and name[1] is Java
+index = 0, value = Swift
+
+index = 1, value = Java
+
+index = 2, value = C++
+
+names length is 3
 
 

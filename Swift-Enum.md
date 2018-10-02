@@ -64,3 +64,36 @@ result:
 2
 
 1
+
+### Enum成員
+```swift
+import UIKit
+
+enum Season {
+    case SPRING, SUMMBER, AUTUMN, WINTER
+    
+    func showSeason() {
+        switch self {
+        case .SPRING:
+            print(self)
+            
+        case .SUMMBER:
+            print(self)
+            
+        case .AUTUMN:
+            print(self)
+            
+        case .WINTER:
+            print(self)
+        }
+    }
+}
+
+var season = Season.AUTUMN
+season.showSeason()
+
+```
+
+result:
+
+AUTUMN

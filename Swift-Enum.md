@@ -55,8 +55,12 @@ func showSeason(season: Season) {
 }
 
 showSeason(season: Season.AUTUMN)
+var s = Season(rawValue: 1)
+showSeason(season: s!)
 
 ```
 result: 
 
 2
+
+1

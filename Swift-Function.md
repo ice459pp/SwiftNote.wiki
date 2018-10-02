@@ -174,3 +174,53 @@ result:
 5
 
 ### Closure閉包
+```
+Closure是函式的一種 但沒有名稱
+```
+
+```swift
+import UIKit
+
+func printCalculate(num1: Int, num2: Int, plus: (Int, Int) -> Int) {
+    let result = plus(num1, num2)
+    print("result is \(result)")
+}
+
+func add(x: Int, y: Int) -> Int {
+    return x + y
+}
+
+// this is normal function parameter expression
+printCalculate(num1: 1, num2: 2, plus: add)
+
+// this is closure parameter expression
+printCalculate(num1: 1, num2: 2, plus: {(x: Int, y: Int) -> Int in return x + y})
+
+// simple you can ignore closure parameter
+printCalculate(num1: 1, num2: 2, plus: {(x, y) in return x + y})
+
+// more simple expression, you can ignore return keyword
+printCalculate(num1: 1, num2: 2, plus: {(x, y) in x + y})
+
+// more simple expression, you can use $index parameter
+printCalculate(num1: 1, num2: 2, plus: {$0 + $1})
+
+// more simple expression, you can ignore plus:
+printCalculate(num1: 1, num2: 2) {$0 + $1}
+
+```
+
+result: 
+
+result is 3
+
+result is 3
+
+result is 3
+
+result is 3
+
+result is 3
+
+result is 3
+
